@@ -43,9 +43,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0060_000.yaml, hash: 'sha256:2856cb4d9c93b8dc0d15311c2edc59c1f5e04b0607b48570c6c7bd0efbab10e7'}
-  - {seq: 1, filename: KR6k0060_001.yaml, hash: 'sha256:146a98253526a2148989114aea9d9ef57985f5303b1ccbbab1328d480c5c9fea'}
+  - {seq: 1, filename: KR6k0060_001.yaml, hash: 'sha256:d3125feec37bb04f60c4f0cf3575b99793d328a5057b0ee7d0de5108e445f8de'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0060_001.markers.yaml, hash: 'sha256:378135e60c6eb73aa5c9fbeb18086fcec3a082e5315182bbdf3989f790e0ccee'}
+  - {seq: 0, role: markers, filename: assets/KR6k0060_000.markers.yaml, hash: 'sha256:d9557437877056aa87d245382b884d5ec14446c9b9b84507b3145ec379cab8c4'}
+  - {seq: 1, role: markers, filename: assets/KR6k0060_001.markers.yaml, hash: 'sha256:6fea89232eaf940012bf5cc653c65d628f248167d90ea707fc2ba1a27988b08f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -67,7 +68,4 @@ table_of_contents:
   label: 沙彌十戒法并威儀一卷
   type: juan
   level: 1
-hash: sha256:2e8a45d00d6f299ecfab0577ac88a85c48889ec6d4d91a4cafb84a8f462b0d3b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0c27d241905ad828cdee1817ed5c99a668e156ee7e98dc88ca2166049f643d4a
