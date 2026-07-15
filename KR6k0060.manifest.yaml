@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0060/v1
 canonical_location: https://kanripo.org/bkk/KR6k0060/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 沙彌十戒法并威儀
   identifiers:
@@ -43,10 +43,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0060_000.yaml, hash: 'sha256:2856cb4d9c93b8dc0d15311c2edc59c1f5e04b0607b48570c6c7bd0efbab10e7'}
-  - {seq: 1, filename: KR6k0060_001.yaml, hash: 'sha256:d3125feec37bb04f60c4f0cf3575b99793d328a5057b0ee7d0de5108e445f8de'}
+  - {seq: 1, filename: KR6k0060_001.yaml, hash: 'sha256:d1018028c02b9706037f2779cf5cdf161200616a25947850001be9926786a95e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0060_000.markers.yaml, hash: 'sha256:d9557437877056aa87d245382b884d5ec14446c9b9b84507b3145ec379cab8c4'}
-  - {seq: 1, role: markers, filename: assets/KR6k0060_001.markers.yaml, hash: 'sha256:6fea89232eaf940012bf5cc653c65d628f248167d90ea707fc2ba1a27988b08f'}
+  - {seq: 1, role: markers, filename: assets/KR6k0060_001.markers.yaml, hash: 'sha256:a3add309be42081668db8dfcef0ace570923fabe45bad6ff61f0f1ba785245f8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -68,4 +68,7 @@ table_of_contents:
   label: 沙彌十戒法并威儀一卷
   type: juan
   level: 1
-hash: sha256:0c27d241905ad828cdee1817ed5c99a668e156ee7e98dc88ca2166049f643d4a
+hash: sha256:4ed0b7fef87af92f1f96ef92a0f9ed81eb5884a0f13fec779780ff86f73bb6cb
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
