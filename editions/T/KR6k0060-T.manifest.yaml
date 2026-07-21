@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0060_000-T.yaml, hash: 'sha256:2856cb4d9c93b8dc0d15311c2edc59c1f5e04b0607b48570c6c7bd0efbab10e7'}
+  - {seq: 0, filename: KR6k0060_000-T.yaml, hash: 'sha256:d12285c1fa64ab2cce33d89022dbdc92d2df03191381f494fb03c84a84badd92'}
   - {seq: 1, filename: KR6k0060_001-T.yaml, hash: 'sha256:d3125feec37bb04f60c4f0cf3575b99793d328a5057b0ee7d0de5108e445f8de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0060_000-T.markers.yaml, hash: 'sha256:9f77be5bf59dda68bbf67d29b234db666ea1e6d325722af2a0ee47f1375438a9'}
+  - {seq: 0, role: markers, filename: assets/KR6k0060_000-T.markers.yaml, hash: 'sha256:835292ce6a80a5932d6a7d0789286fb1c39b580904ad463cba1dd64738a24f84'}
   - {seq: 1, role: markers, filename: assets/KR6k0060_001-T.markers.yaml, hash: 'sha256:dd6296bb60609d88b896359de94ef55f64695667eefac42bcbf90757c627bb19'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6k0060_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -45,4 +45,4 @@ table_of_contents:
   label: 沙彌十戒法并威儀一卷
   type: juan
   level: 1
-hash: sha256:61482ae99ff7206a2b92863ac83e22c2bc49eeac926c087d5b329c9128af6b74
+hash: sha256:0686fb99f3c61800e535f671dc30c25bcac88b26ceb3f53a081c27c6abd88bc2

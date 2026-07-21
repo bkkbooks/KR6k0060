@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6k0060/t/v1/juan/0
 seq: 0
-front:
+body:
   text: 沙彌十戒法并威儀序夫乾坤覆載以人為貴立身處世以禮儀之本君臣父子非禮不立防邪止姦非禮不禁和國崇婚非禮不定遜悌鄉邑非禮不通師徒朋友非禮不敬吊喪問疾非禮不行昔先賢垂範永以為軌則喪祭之儀世務之急是以信行之機旦夕之要今世浮遊或輕或重或深或淺不諧法則以致譏論
   hash: sha256:caef0029078c390d65fa318686205292d1b7cda811826efc062beccebeacac24
   markers:
   - {type: 序, offset: 0, content: 序, id: KR6k0060_T_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 沙彌十戒法并威儀
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T24/T24n1471.xml
     old_id: T24n1471
-hash: sha256:2856cb4d9c93b8dc0d15311c2edc59c1f5e04b0607b48570c6c7bd0efbab10e7
+hash: sha256:d12285c1fa64ab2cce33d89022dbdc92d2df03191381f494fb03c84a84badd92

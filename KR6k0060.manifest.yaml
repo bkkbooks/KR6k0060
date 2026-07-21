@@ -42,17 +42,17 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0060_000.yaml, hash: 'sha256:2856cb4d9c93b8dc0d15311c2edc59c1f5e04b0607b48570c6c7bd0efbab10e7'}
+  - {seq: 0, filename: KR6k0060_000.yaml, hash: 'sha256:d12285c1fa64ab2cce33d89022dbdc92d2df03191381f494fb03c84a84badd92'}
   - {seq: 1, filename: KR6k0060_001.yaml, hash: 'sha256:d1018028c02b9706037f2779cf5cdf161200616a25947850001be9926786a95e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0060_000.markers.yaml, hash: 'sha256:d9557437877056aa87d245382b884d5ec14446c9b9b84507b3145ec379cab8c4'}
+  - {seq: 0, role: markers, filename: assets/KR6k0060_000.markers.yaml, hash: 'sha256:4d6846d114445d5f7c5151ef72b43e79711ba91dfd5567faff9dc17b76782128'}
   - {seq: 1, role: markers, filename: assets/KR6k0060_001.markers.yaml, hash: 'sha256:a3add309be42081668db8dfcef0ace570923fabe45bad6ff61f0f1ba785245f8'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6k0060_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -68,7 +68,7 @@ table_of_contents:
   label: 沙彌十戒法并威儀一卷
   type: juan
   level: 1
-hash: sha256:4ed0b7fef87af92f1f96ef92a0f9ed81eb5884a0f13fec779780ff86f73bb6cb
+hash: sha256:0d4a683eda61aae54a2d88939e92134de6d1dcbada0fb8ae5bc7f3aa019e7771
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
